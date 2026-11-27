@@ -22,3 +22,39 @@ seat_numbers = [1,2,3,4,5]
 # print("The data type of is_ac_available: ", type(is_ac_available))
 # print("The data type of seat_number: ", type(seat_numbers))
 
+# Getting Passenger Details
+print("-----Indian Railway Booking System-----") 
+name = input("Enter Your Name: ")
+age = int(input("Enter your age: "))
+destination = input("Enter your destination: ")
+
+# Display booking confirmed
+print("\n=== Booking Details ===")
+print(f"Passenger: {name}")
+print(f"Age: {age}")
+print(f"Destination: {destination}")
+print("Booking Confirmed!")
+
+# Arthimetic Operators
+
+base_price = 1500
+service_charge = 100
+total_price = base_price + service_charge
+
+print(f"Base Price: ₹{base_price}")
+print(f"Service Charge: ₹{service_charge}")
+print(f"Total Price: ₹{total_price}")
+
+# Comparison operators
+
+passenger_age = age
+senior_citizen_age = 60
+is_senior = passenger_age >= senior_citizen_age
+
+print(f"\nis passenger senior citizen {is_senior}")
+
+# Logical operators
+
+has_ticket = True
+has_id_proof = True
+can_board = has_ticket and has_id_proof
