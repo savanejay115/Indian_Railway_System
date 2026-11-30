@@ -23,38 +23,79 @@ seat_numbers = [1,2,3,4,5]
 # print("The data type of seat_number: ", type(seat_numbers))
 
 # Getting Passenger Details
-print("-----Indian Railway Booking System-----") 
-name = input("Enter Your Name: ")
-age = int(input("Enter your age: "))
-destination = input("Enter your destination: ")
+# print("-----Indian Railway Booking System-----") 
+# name = input("Enter Your Name: ")
+# age = int(input("Enter your age: "))
+# destination = input("Enter your destination: ")
 
-# Display booking confirmed
-print("\n=== Booking Details ===")
-print(f"Passenger: {name}")
-print(f"Age: {age}")
-print(f"Destination: {destination}")
-print("Booking Confirmed!")
+# # Display booking confirmed
+# print("\n=== Booking Details ===")
+# print(f"Passenger: {name}")
+# print(f"Age: {age}")
+# print(f"Destination: {destination}")
+# print("Booking Confirmed!")
 
-# Arthimetic Operators
+# # Arthimetic Operators
 
-base_price = 1500
-service_charge = 100
-total_price = base_price + service_charge
+# base_price = 1500
+# service_charge = 100
+# total_price = base_price + service_charge
 
-print(f"Base Price: ₹{base_price}")
-print(f"Service Charge: ₹{service_charge}")
-print(f"Total Price: ₹{total_price}")
+# print(f"Base Price: ₹{base_price}")
+# print(f"Service Charge: ₹{service_charge}")
+# print(f"Total Price: ₹{total_price}")
 
-# Comparison operators
+# # Comparison operators
 
-passenger_age = age
-senior_citizen_age = 60
-is_senior = passenger_age >= senior_citizen_age
+# passenger_age = age
+# senior_citizen_age = 60
+# is_senior = passenger_age >= senior_citizen_age
 
-print(f"\nis passenger senior citizen {is_senior}")
+# print(f"\nis passenger senior citizen {is_senior}")
 
 # Logical operators
 
-has_ticket = True
-has_id_proof = True
-can_board = has_ticket and has_id_proof
+# has_ticket = True
+# has_id_proof = True
+# can_board = has_ticket and has_id_proof
+
+# Control flow - if Statments
+
+# Age based Pricings
+
+# age = int(input("Enter yor age: "))
+# if age < 5:
+#     price = 0
+#     category = "Infant(Free)"
+# elif age < 12 :
+#     price = 750
+#     category = "Child( 50% discount )"
+# elif age >= 60:
+#     price = 1200
+#     category = "Senior Citizen( 12% DIscount )"
+# else:
+#     price = 1500
+#     category = "Adult"
+# print(f"Category: {category}")
+# print(f"Ticket Price: ₹{price}")
+
+# For Loop - Display available trains
+
+# trains = [
+#     {"name": "Rajdhani Express",
+#      "number": 12301,
+#      "destination":"New Delhi"},
+#     {"name": "Shatabi Express",
+#      "number": 12001,
+#      "destination":"Chennai"},
+#     {"name": "Duronto Express",
+#      "number": 12291,
+#      "destination":"Mumbai"}
+# ]
+# print("Available Trains")
+# for train in trains:
+#     print(f"{train['number']} - {train['name']} to {train['destination']}")
+    
+# while loop - Booking System Menu
+
+
