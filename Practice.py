@@ -72,3 +72,47 @@ seat_number = [1,2,3,4,5]
 # print("Number of vowels: ", count)
 
 # While loop
+# i = 1
+# while i <= 10:
+#     print(i)
+#     i+=1
+
+# while i<= 10:
+#     total += 1
+#     i += 1
+# print("Total: ", total)
+
+# num = 1234
+# reverse = 0
+
+# while num > 0:
+#     digit = num % 10
+#     reverse = reverse * 10 + digit 
+#     num //= 10
+
+# print("Reverse number: ",reverse)
+
+def welcome():
+    print("Welcome to Professional Course!!")
+    print("Lets Learn Data Science")
+welcome()
+
+def age_verification():
+    age = int(input("Enter your Age: "))
+    
+    if age >= 18:
+        print("Applicable for the License")
+    else:
+        print("Try Again machha")
+age_verification()
+
+
+def login(user_name):
+    password=input("Enter your Password: ")
+    while password != "jaysavane":
+        print("Wrong Password!!")
+        password = input("Enter your Password!: ")
+    
+    else:
+        print(f"Welcome, {user_name}")
+login("jay")    

@@ -98,4 +98,20 @@ seat_numbers = [1,2,3,4,5]
     
 # while loop - Booking System Menu
 
+print("\n== Booking Menu ==")
+Choice = 0
 
+while Choice !=3:
+    print("1. Booking Ticket")
+    print("2.Check Status")
+    print("3.Exit")
+    Choice = int(input("Enter Your Choice: "))
+    
+    if Choice == 1:
+        print("Booking ticket.....")
+    elif Choice == 2:
+        print("Checking Status.....")
+    elif Choice == 3:
+        print("Thank you for using Indian railways!")
+    else:
+        print("Invalid Choice")
