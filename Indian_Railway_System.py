@@ -98,20 +98,48 @@ seat_numbers = [1,2,3,4,5]
     
 # while loop - Booking System Menu
 
-print("\n== Booking Menu ==")
-Choice = 0
+# print("\n== Booking Menu ==")
+# Choice = 0
 
-while Choice !=3:
-    print("1. Booking Ticket")
-    print("2.Check Status")
-    print("3.Exit")
-    Choice = int(input("Enter Your Choice: "))
+# while Choice !=3:
+#     print("1. Booking Ticket")
+#     print("2.Check Status")
+#     print("3.Exit")
+#     Choice = int(input("Enter Your Choice: "))
     
-    if Choice == 1:
-        print("Booking ticket.....")
-    elif Choice == 2:
-        print("Checking Status.....")
-    elif Choice == 3:
-        print("Thank you for using Indian railways!")
-    else:
-        print("Invalid Choice")
+#     if Choice == 1:
+#         print("Booking ticket.....")
+#     elif Choice == 2:
+#         print("Checking Status.....")
+#     elif Choice == 3:
+#         print("Thank you for using Indian railways!")
+#     else:
+#         print("Invalid Choice")
+        
+# Trains details using build in function
+
+# train = [
+#     {"name": "Rajdhani","Price":2500,"duration":16},
+#     {"name": "Shatabdi","Price":1800,"duration":8},
+#     {"name": "Duronto","Price":2000,"duration":12},
+# ]
+
+# # Map
+
+# train_names = list(map(lambda x:x['name'],train))
+# print(f"\nTrain Names: {train_names}")
+
+# # filter
+# affordable_trains = list(filter(lambda x:x['Price'] < 2200,train))
+# print("Affordable Trains: ",[t["name"] for t in affordable_trains])
+
+
+# # sorted
+
+# sorted_by_price = sorted(train,key=lambda x:x["Price"])
+# print("Sorted by price: ",[t["name"] for t in sorted_by_price])
+
+# class Train:
+#     def 
+#     def __init__(self,train_number,name,source,destination,total_seats):
+        

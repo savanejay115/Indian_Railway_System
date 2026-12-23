@@ -1,0 +1,66 @@
+import requests
+
+# url = "https://quotes.toscrape.com/"
+# response = requests.get(url)
+
+# print(response.status_code)
+# print(response.text[:500])
+
+# parsing HTML :
+from bs4 import BeautifulSoup
+# html = """
+# <html><body>
+# <h1><Welcome></h1>
+# <p>This is a Test Paragraph. </p>
+# </body></html>
+# """
+# soup = BeautifulSoup(html,"html.parser")
+# print(soup.h1.text)  # output: Welcome
+# print(soup.p.text) # Output: This is a test paragraph
+
+# step 1: Send request
+# url = "https://quotes.toscrape.com/"
+# response = requests.get(url)
+
+# # step 2: Parse HTMl
+# soup = BeautifulSoup(response.text, "html.parser")
+
+# # step 3: Extract quotes and authors
+# quotes = soup.find_all("span",class_= "text")
+# authors = soup.find_all("small",class_= "author")
+
+# # step 4: Display results
+# for quote, author in zip(quotes, authors):
+#     print(f"{author.text}said: {quote.text}")
+
+# 1 requests.get(url) Fetch HTML page
+# 2 BeautifulSoup(response.text, "html.parser") Parse the page
+# 3 find_all() Locate all matching tags
+# 4 zip() pair authors with their quotes
+# scraping Product Title & Prices
+# import requests 
+# from bs4 import BeautifulSoup 
+
+# url = "https://books.toscrape.com/"
+# response = requests.get(url)
+# soup = BeautifulSoup(response.text, "html.parser")
+# books = soup.find_all("article", class_="product_pod")
+# for book in books:
+#     title = book.h3.a["title"]
+#     price = book.find("p", class_= "price_color").text
+#     print(f"{title} - {price}")
+
+import csv
+url = "https://quotes.toscrape.com/"
+response = requests.get(url)
+soup = BeautifulSoup(response.text, "html.parser")
+
+quotes = soup.find_all("span", class_="text")
+authors = soup.find_all("small", class_="author")
+
+with open("quotes.csv", "w", newline="", encoding="utf-8") as file:
+    writer = csv.writer(file)
+    writer.writerow(["Quote","Author"])
+    for quote, author in zip(quotes, authors):
+        writer.writerow([quote.text, author.text])
+print("Quotes saved to quotes.csv")
